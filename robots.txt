@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Sitemap: https://cointaboo.github.io/apple-id-region-guide/sitemap.xml
